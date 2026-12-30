@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Astyle adressen</title>
+<meta http-equiv="refresh" content="0; url=https://christophecuppens.github.io/astyle-uren/adres/">
+<script>
+(function () {
+  // Deze site is verhuisd. Ruim de oude service worker op en ga naar de nieuwe app.
+  try {
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (rs) {
+        rs.forEach(function (r) { if (r.scope.indexOf("/astyle-adressen/") >= 0) r.unregister(); });
+      }).catch(function () {});
+    }
+  } catch (e) {}
+  location.replace("https://christophecuppens.github.io/astyle-uren/adres/" + location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>De adressen-app staat nu op <a href="https://christophecuppens.github.io/astyle-uren/adres/">christophecuppens.github.io/astyle-uren/adres/</a>.</p>
+</body>
+</html>

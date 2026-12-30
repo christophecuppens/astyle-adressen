@@ -1,5 +1,12 @@
 # Astyle adressen
 
-Adressen-app van klanten: https://christophecuppens.github.io/astyle-adressen/
+De adressen-app staat nu op: https://christophecuppens.github.io/astyle-uren/adres/
 
-De app zelf staat in de map `adres/` van de repo `christophecuppens/astyle-uren`. GitHub Pages kopieert die map hier naartoe bij elke wijziging (en elke 6 uur).
+Deze site (https://christophecuppens.github.io/astyle-adressen/) stuurt door naar de nieuwe plek.
+De app zelf staat in de map `adres/` van de repo `christophecuppens/astyle-uren`.
+
+## Bestanden
+
+- `site/index.html`: stuurt door naar de nieuwe app en schrijft oude service workers uit.
+- `site/sw.js`: ruimt de oude opslag op en stopt.
+- `.github/workflows/pages.yml`: zet `site/` online, met de pictogrammen en het manifest uit `adres/`.

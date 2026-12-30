@@ -20,6 +20,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Bestanden ophalen
+        uses: actions/checkout@v4
       - name: Adressen-app ophalen uit astyle-uren
         uses: actions/checkout@v4
         with:
@@ -29,7 +31,9 @@ jobs:
       - name: Site klaarzetten
         run: |
           mkdir _site
-          cp -R src/adres/. _site/
+          cp -R site/. _site/
+          cp src/adres/icon-180.png src/adres/icon-192.png src/adres/icon-512.png _site/
+          cp src/adres/manifest.webmanifest _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
